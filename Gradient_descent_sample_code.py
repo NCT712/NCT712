@@ -7,6 +7,7 @@ import matplotlib.pyplot as plt
 import pickle
 from matplotlib import style
 
+# Tuyen
 data = pd.read_csv("HAND_CODING\\student-mat.csv", sep = ";")
 data = data[["G1", "G2", "G3", "studytime", "failures", "absences"]]
 
